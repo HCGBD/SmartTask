@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
-import TaskPriorityPieChart from "../components/Tasks/TaskPriorityPieChart";
-import TaskCompletionBarChart from "../components/Tasks/TaskCompletionBarChart";
+import TaskPriorityPieChart from "../components/tasks/TaskPriorityPieChart";
+import TaskCompletionBarChart from "../components/tasks/TaskCompletionBarChart";
 import { getTasks } from "../lib/SupabaseClient";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
