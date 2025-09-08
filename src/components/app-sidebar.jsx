@@ -5,8 +5,8 @@ import { ListTodo, PieChart, SearchCode } from "lucide-react"
 import { supabase } from '@/lib/SupabaseClient';
 import logo from '@/assets/img/gn4.jpg';
 
-import { NavMain } from "@/components/nav-main"
-import { NavUser } from "@/components/nav-user"
+import { NavMain } from "./nav-main"
+import { NavUser } from "./nav-user"
 import {
   Sidebar,
   SidebarContent,

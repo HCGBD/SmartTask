@@ -1,6 +1,6 @@
 import { LogOut, Moon, Sun } from "lucide-react"
 import { supabase } from '@/lib/SupabaseClient';
-import { useTheme } from "@/components/theme-provider";
+import { useTheme } from "./theme-provider";
 
 import {
   Avatar,

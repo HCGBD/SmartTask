@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { AppSidebar } from "@/components/app-sidebar"
+import { AppSidebar } from "../components/app-sidebar"
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -21,12 +21,12 @@ import {
   SidebarProvider,
   SidebarTrigger,
 } from "@/components/ui/sidebar"
-import TaskList from "@/components/Tasks/TaskList.jsx";
-import TaskCreateDialog from "@/components/Tasks/TaskCreateDialog";
-import TaskEditDialog from "@/components/Tasks/TaskEditDialog";
-import StatisticsPage from "@/pages/StatisticsPage.jsx";
-import { getTasks, updateTask, deleteTask } from "@/lib/SupabaseClient";
-import { requestNotificationPermission, scheduleNotification } from "@/lib/notificationManager";
+import TaskList from "../components/tasks/TaskList";
+import TaskCreateDialog from "../components/tasks/TaskCreateDialog";
+import TaskEditDialog from "../components/tasks/TaskEditDialog";
+import StatisticsPage from "../pages/StatisticsPage";
+import { getTasks, updateTask, deleteTask } from "../lib/SupabaseClient";
+import { requestNotificationPermission, scheduleNotification } from "../lib/notificationManager";
 import { Activity, CreditCard, DollarSign, CheckCircle } from "lucide-react"
 import { Routes, Route } from 'react-router-dom';
 
